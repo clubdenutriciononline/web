@@ -1,0 +1,131 @@
+{
+ "_tipo": "foto",
+ "presion-social-ansiedad-comida": {
+  "blog-cover": {
+   "aspect": "16:9",
+   "prompt": "Photorealistic editorial lifestyle photograph, natural warm daylight, soft shallow depth of field, warm Spanish family dining room with plants and natural materials, muted earthy tones. A Spanish woman around 40 years old wearing a sage-green knitted jumper sits at a family lunch table with her plate in front of her and a thoughtful, slightly withdrawn expression, while relatives talk and serve food softly out of focus around her. Natural look. No readable text, no logos, no watermark."
+  },
+  "blog-imagen-1": {
+   "aspect": "9:16",
+   "prompt": "Vertical editorial wellbeing infographic in Spanish, soft beige background, clean modern design. Title at the top: 'El círculo de la restricción'. In the centre a realistic woman around 40 looking at a plate with a worried expression. Five rounded white label boxes with small icons connected by thin lines, with this exact Spanish text: 'Comentarios y dietas', 'Te controlas', 'Hambre acumulada', 'Comes sin control', 'Culpa'. Correct Spanish spelling with accents. No other text, no logos, no watermark."
+  },
+  "blog-imagen-2": {
+   "aspect": "9:16",
+   "prompt": "Vertical editorial wellbeing infographic in Spanish, soft beige background, clean modern design. Title at the top: 'Cómo protegerte'. A calm smiling woman around 40 eating a balanced meal at the bottom. Five rounded white boxes with simple icons stacked vertically, with this exact Spanish text: 'Come regular', 'Ten una respuesta corta', 'Cuida tus redes', 'Escucha tu hambre', 'Sé amable contigo'. Correct Spanish spelling with accents. No other text, no logos, no watermark."
+  }
+ },
+ "hambre-poco-despues-de-comer": {
+  "blog-cover": {
+   "aspect": "16:9",
+   "prompt": "Photorealistic editorial lifestyle photograph, natural warm daylight, soft shallow depth of field, bright Mediterranean kitchen with plants and natural materials, muted earthy tones. A Spanish woman around 40 years old wearing a coral cotton shirt opens a kitchen cupboard looking for a snack shortly after lunch, an empty plate and a glass of water on the counter behind her, slightly puzzled expression. Natural look. No readable text, no logos, no watermark."
+  },
+  "blog-imagen-1": {
+   "aspect": "9:16",
+   "prompt": "Vertical editorial nutrition infographic in Spanish, soft beige background, clean modern design. Title at the top: 'Por qué vuelve el hambre'. In the centre a realistic woman around 40 with her stomach softly highlighted. Five rounded white label boxes with small icons connected by thin lines, with this exact Spanish text: 'Poca proteína', 'Poca fibra', 'Harinas refinadas', 'Comer deprisa', 'Dormir poco'. Correct Spanish spelling with accents. No other text, no logos, no watermark."
+  },
+  "blog-imagen-2": {
+   "aspect": "9:16",
+   "prompt": "Vertical editorial nutrition infographic in Spanish, soft beige background, clean modern design. Title at the top: 'Un plato que sacia'. In the centre a realistic top view of a round plate divided into sections: half with vegetables, a quarter with salmon and egg, a quarter with brown rice, and a drizzle of olive oil. Four rounded white label boxes with small icons connected by thin lines, with this exact Spanish text: 'Medio plato de verduras', 'Un cuarto de proteína', 'Un cuarto de integrales', 'Grasa saludable'. Correct Spanish spelling with accents. No other text, no logos, no watermark."
+  }
+ },
+ "alimentacion-estilo-vida-tiroides": {
+  "blog-cover": {
+   "aspect": "16:9",
+   "prompt": "Photorealistic editorial lifestyle photograph, natural warm daylight, soft shallow depth of field, bright Mediterranean kitchen with plants and natural materials, muted earthy tones. A Spanish woman around 45 years old with shoulder-length brown hair, wearing a soft blue linen blouse, prepares a plate with baked fish, a boiled egg and roasted vegetables on the kitchen counter, relaxed smiling expression. Natural look. No readable text, no logos, no watermark."
+  },
+  "blog-imagen-1": {
+   "aspect": "9:16",
+   "prompt": "Vertical editorial health infographic in Spanish, soft beige background, clean modern design. Title at the top: 'Lo que necesita tu tiroides'. In the centre a realistic woman figure around 45 with the thyroid gland in her neck softly highlighted. Five rounded white label boxes with small icons connected by thin lines, with this exact Spanish text: 'Yodo', 'Selenio', 'Hierro', 'Zinc', 'Vitamina D'. Correct Spanish spelling with accents. No other text, no logos, no watermark."
+  },
+  "blog-imagen-2": {
+   "aspect": "9:16",
+   "prompt": "Vertical editorial health infographic in Spanish, soft beige background, clean modern design. Title at the top: 'Cómo tomar la pastilla'. A realistic glass of water and a small white pill on a bedside table at the bottom, morning light. Four rounded white boxes with simple icons stacked vertically, with this exact Spanish text: 'En ayunas, con agua', 'Café, 30-60 min después', 'Hierro y calcio: 4 horas', 'Siempre a la misma hora'. Correct Spanish spelling with accents. No other text, no logos, no watermark."
+  }
+ },
+ "falta-actividad-fisica-mal-descanso": {
+  "blog-cover": {
+   "aspect": "16:9",
+   "prompt": "Photorealistic editorial lifestyle photograph, natural warm daylight, soft shallow depth of field, cosy Mediterranean living room in the evening with warm lamp light and plants, muted earthy tones. A Spanish woman around 40 years old wearing a mauve hoodie sits tired on the sofa at night looking at her phone, a pair of unused trainers on the floor beside the sofa, weary expression. Natural look. No readable text, no logos, no watermark."
+  },
+  "blog-imagen-1": {
+   "aspect": "9:16",
+   "prompt": "Vertical editorial wellbeing infographic in Spanish, soft beige background, clean modern design. Title at the top: 'Un círculo que agota'. In the centre a realistic tired woman around 40 lying awake in bed. Four rounded white label boxes with small icons arranged in a circle around her with curved arrows between them, with this exact Spanish text: 'Te mueves poco', 'Duermes peor', 'Menos energía', 'Menos ganas de moverte'. Correct Spanish spelling with accents. No other text, no logos, no watermark."
+  },
+  "blog-imagen-2": {
+   "aspect": "9:16",
+   "prompt": "Vertical editorial wellbeing infographic in Spanish, soft beige background, clean modern design. Title at the top: 'Rompe el círculo'. A smiling woman around 40 walking outdoors in the morning sun at the bottom. Five rounded white boxes with simple icons stacked vertically, with this exact Spanish text: 'Paseo por la mañana', 'Levántate cada hora', 'Fuerza dos veces por semana', 'Horarios de sueño', 'Pantallas fuera de la cama'. Correct Spanish spelling with accents. No other text, no logos, no watermark."
+  }
+ },
+ "grasa-abdominal-resistencia-insulina": {
+  "blog-cover": {
+   "aspect": "16:9",
+   "prompt": "Photorealistic editorial lifestyle photograph, natural warm daylight, soft shallow depth of field, calm bright bedroom with plants and natural materials, muted earthy tones. A Spanish woman around 45 years old wearing a fitted white T-shirt and grey trousers measures her waist with a soft tape measure, calm and curious expression. Natural look. No readable text, no logos, no watermark."
+  },
+  "blog-imagen-1": {
+   "aspect": "9:16",
+   "prompt": "Vertical editorial health infographic in Spanish, soft beige background, clean modern design. Title at the top: 'Grasa abdominal e insulina'. In the centre a realistic woman figure around 45 with the abdomen softly highlighted, showing visceral fat around the organs in a soft yellow tone. Four rounded white label boxes with small icons connected by thin lines, with this exact Spanish text: 'Insulina alta', 'Más grasa visceral', 'Inflamación', 'Hígado graso'. Correct Spanish spelling with accents. No other text, no logos, no watermark."
+  },
+  "blog-imagen-2": {
+   "aspect": "9:16",
+   "prompt": "Vertical editorial health infographic in Spanish, soft beige background, clean modern design. Title at the top: 'Cómo reducirla'. A woman around 45 lifting a light dumbbell at the bottom. Five rounded white boxes with simple icons stacked vertically, with this exact Spanish text: 'Menos azúcar y harinas', 'Proteína y verdura', 'Entrena la fuerza', 'Camina tras comer', 'Duerme 7-8 horas'. Correct Spanish spelling with accents. No other text, no logos, no watermark."
+  }
+ },
+ "alimentacion-calmar-inflamacion-intestinal": {
+  "blog-cover": {
+   "aspect": "16:9",
+   "prompt": "Photorealistic editorial lifestyle photograph, natural warm daylight, soft shallow depth of field, warm Mediterranean kitchen with plants and natural materials, muted earthy tones. A Spanish woman around 40 years old wearing a cream knitted cardigan serves herself a bowl of warm orange vegetable soup at the kitchen table, a cup of herbal tea beside it, calm content expression. Natural look. No readable text, no logos, no watermark."
+  },
+  "blog-imagen-1": {
+   "aspect": "9:16",
+   "prompt": "Vertical editorial nutrition infographic in Spanish, soft beige background, clean modern design. Title at the top: 'Calman tu intestino'. In the centre a realistic illustration of a healthy intestine surrounded by vegetables, salmon and olive oil. Five rounded white label boxes with small icons connected by thin lines, with this exact Spanish text: 'Verduras cocinadas', 'Pescado azul', 'Aceite de oliva', 'Fermentados', 'Cúrcuma y jengibre'. Correct Spanish spelling with accents. No other text, no logos, no watermark."
+  },
+  "blog-imagen-2": {
+   "aspect": "9:16",
+   "prompt": "Vertical editorial nutrition infographic in Spanish, soft beige background, clean modern design. Title at the top: 'En los días de brote'. A calm woman around 40 with a bowl of soup at the bottom. Four rounded white boxes with simple icons stacked vertically, with this exact Spanish text: 'Comidas pequeñas', 'Verduras en crema', 'Proteína suave', 'Mucho líquido'. Correct Spanish spelling with accents. No other text, no logos, no watermark."
+  }
+ },
+ "receta-tortilla-verduras-pan-integral": {
+  "blog-ingredientes": {
+   "aspect": "4:3",
+   "prompt": "Delicate watercolour and fine ink illustration painted directly on a pure white background that fills the whole image edge to edge, no paper sheet, no frame, no border, no shadow, soft natural colours, ingredients arranged neatly and spaced apart across the whole image: six eggs, a courgette, a red pepper, an onion, a bunch of fresh spinach, a bottle of olive oil, a small bowl of dried oregano, four slices of wholegrain bread and a ripe tomato. Cookbook style. No text, no labels, no watermark."
+  },
+  "blog-paso-1": {
+   "aspect": "4:3",
+   "prompt": "Photorealistic overhead cooking photograph, natural daylight, rustic Mediterranean kitchen: a non-stick frying pan with sliced onion, diced red pepper and diced courgette gently frying in olive oil, a wooden spatula beside it. No text, no logos, no watermark."
+  },
+  "blog-paso-2": {
+   "aspect": "4:3",
+   "prompt": "Photorealistic cooking photograph, natural daylight, rustic Mediterranean kitchen: a large ceramic bowl with beaten eggs mixed with sauteed vegetables and wilted spinach, a whisk resting on the edge. No text, no logos, no watermark."
+  },
+  "blog-paso-3": {
+   "aspect": "4:3",
+   "prompt": "Photorealistic cooking photograph, natural daylight, rustic Mediterranean kitchen: a golden vegetable omelette being flipped onto a plate over a frying pan by the hands of a woman. No text, no logos, no watermark."
+  },
+  "blog-resultado": {
+   "aspect": "16:9",
+   "prompt": "Photorealistic food photograph, natural window light, rustic wooden table: a thick, juicy Spanish vegetable omelette with courgette, red pepper and spinach cut into wedges on a wooden board, slices of toasted wholegrain bread rubbed with tomato and olive oil beside it, a small green salad. No text, no logos, no watermark."
+  }
+ },
+ "receta-pizza-keto-base-coliflor": {
+  "blog-ingredientes": {
+   "aspect": "4:3",
+   "prompt": "Delicate watercolour and fine ink illustration painted directly on a pure white background that fills the whole image edge to edge, no paper sheet, no frame, no border, no shadow, soft natural colours, ingredients arranged neatly and spaced apart across the whole image: a whole cauliflower, two eggs, a small bowl of grated mozzarella, a wedge of parmesan, a fresh mozzarella ball, a small bowl of crushed tomato, a few sliced mushrooms, a small bowl of black olives, a sprig of fresh basil, a small bowl of dried oregano and a bottle of olive oil. Cookbook style. No text, no labels, no watermark."
+  },
+  "blog-paso-1": {
+   "aspect": "4:3",
+   "prompt": "Photorealistic overhead cooking photograph, natural daylight, rustic Mediterranean kitchen: a ceramic bowl full of finely grated cauliflower with a rice-like texture, a few cauliflower florets and a box grater beside it. No text, no logos, no watermark."
+  },
+  "blog-paso-2": {
+   "aspect": "4:3",
+   "prompt": "Photorealistic cooking photograph, natural daylight, rustic Mediterranean kitchen: the hands of a woman squeezing cooked grated cauliflower inside a clean kitchen towel over a bowl, water dripping out. No text, no logos, no watermark."
+  },
+  "blog-paso-3": {
+   "aspect": "4:3",
+   "prompt": "Photorealistic cooking photograph, natural daylight, rustic Mediterranean kitchen: two round thin cauliflower pizza bases pressed on baking paper on an oven tray, ready to bake, seen from above. No text, no logos, no watermark."
+  },
+  "blog-resultado": {
+   "aspect": "16:9",
+   "prompt": "Photorealistic food photograph, natural window light, rustic wooden table: a golden crispy cauliflower-crust pizza topped with tomato, melted fresh mozzarella, sliced mushrooms, black olives and fresh basil leaves, cut into slices on a wooden board. No text, no logos, no watermark."
+  }
+ }
+}

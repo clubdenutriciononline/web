@@ -56,9 +56,16 @@ const SECCION_TARJETAS = /soluci|consejo|estrategia|recomendaci|c[oó]mo (mejora
 // Un tema puede tener varios iconos para alternar (pedido de la usuaria,
 // 25 oct: el sueño alterna las «Z» y la cama, no siempre la cara dormida);
 // se elige según el título, así cada apartado conserva siempre el suyo.
+// Ampliado con la tanda 3 (31 oct): redes, respuesta o límite, última hora
+// del día, azúcar, hambre, alguien de confianza, amable, «camina», «cena», y
+// «hidratos» ya no cuenta como hidratación.
 type Icono = { svg: string };
 const ICONOS_POR_TEMA: [RegExp, Icono | Icono[]][] = [
-  [/pantalla|m[oó]vil|tecnolog|digital/, iconos.movil],
+  [/pantalla|m[oó]vil|tecnolog|digital|redes/, iconos.movil],
+  [/respuesta|l[ií]mite|decir que no/, iconos.manoAlto],
+  [/[uú]ltima hora|antes de dormir/, iconos.luna],
+  [/az[uú]car|dulce|harina/, iconos.piruleta],
+  [/hambre|saciedad/, iconos.estomago],
   [/cafe[ií]na|caf[eé]|alcohol|estimulante|(^|\s)t[eé](\s|$)/, iconos.taza],
   [/entorno|dormitorio|habitaci[oó]n|cama/, iconos.cama],
   [/sue[nñ]o|dorm|duerm|descans|noche/, [iconos.sueno, iconos.cama]],
@@ -73,23 +80,23 @@ const ICONOS_POR_TEMA: [RegExp, Icono | Icono[]][] = [
   [/pausa|desconect|respira|medita|mindful|relaj|yoga/, iconos.meditacion],
   [/estr[eé]s|ansiedad|calma|emocion|tensi[oó]n/, iconos.caraSonrojada],
   [/fuerza|m[uú]sculo|pesas/, iconos.mancuerna],
-  [/actividad|ejercicio|mov[ei]|mu[eé]vete|deporte|entren|caminar|paseo/, iconos.ejercicio],
-  [/relaci[oó]n|relaciones|apoyo|social|acompa|grupo|pareja|amig|entorno|otras personas/, iconos.personasAmigas],
-  [/hidrat|agua|beber/, iconos.vasoAgua],
+  [/actividad|ejercicio|mov[ei]|mu[eé]vete|deporte|entren|camina|paseo/, iconos.ejercicio],
+  [/relaci[oó]n|relaciones|apoyo|social|acompa|grupo|pareja|amig|entorno|otras personas|alguien|confianza/, iconos.personasAmigas],
+  [/hidrat(?!o)|hidr[aá]tate|agua|beber/, iconos.vasoAgua],
   [/suplement|vitamina|mineral|magnesio|hierro/, iconos.pastillas],
   [/plato|verdura|vegetal|fruta|tentempi/, iconos.zanahoria],
   [/integral|cereal|hidrato|avena/, iconos.espiga],
   [/grasa|aceite|pescado|omega/, iconos.pescado],
   [/fibra|legumbre/, iconos.hojaVerde],
   [/prote[ií]na/, iconos.cubiertos],
-  [/aliment|dieta|comida|comer|come|nutri|cocina|receta|antiinflamatori/, iconos.cestaComida],
+  [/aliment|dieta|comida|comer|come|nutri|cocina|receta|antiinflamatori|cena/, iconos.cestaComida],
   [/m[eé]dic|profesional|consult|doctor|ginec|diagn[oó]stico|tratamiento|ayuda/, iconos.doctora],
   [/calor|caliente/, iconos.fuego],
   [/luz|sol|ritmo/, iconos.sol],
   [/gratitud|diario|escrib|carta|cuaderno|apunta|anota|registr/, iconos.biblioteca],
   [/detalle|f[ií]jate|atenci[oó]n/, iconos.ojo],
   [/meta|objetiv|constan/, iconos.diana],
-  [/voz alta|agradece|gracias/, iconos.corazon],
+  [/voz alta|agradece|gracias|amable/, iconos.corazon],
   [/h[aá]bito|rutina|horario|regular|momento fijo|cada d[ií]a|plan |d[ií]as malos/, iconos.calendario],
   [/carga|delega|tiempo|corta|minuto/, iconos.reloj],
   [/80\/20/, iconos.check],
