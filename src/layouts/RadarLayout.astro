@@ -16,6 +16,8 @@ import ShareButtons from '../components/ShareButtons.astro';
 import ArticulosRelacionados from '../components/ArticulosRelacionados.astro';
 import { cajasRadar, NIVELES_EVIDENCIA } from '../lib/radar-html';
 import { radar } from '../lib/iconos';
+import { Image } from 'astro:assets';
+import { existsSync } from 'node:fs';
 import type { CollectionEntry } from 'astro:content';
 
 interface Props {
@@ -24,8 +26,15 @@ interface Props {
 }
 
 const { entry, relacionados } = Astro.props;
-const { title, titular, description, seo, date, fechaNoticia, updated, nivelEvidencia, fuente } = entry.data;
+const { title, titular, description, seo, date, fechaNoticia, updated, nivelEvidencia, fuente, image, imageAlt } = entry.data;
 const url = new URL(Astro.url.pathname, Astro.site).href;
+// Imagen para compartir (3 nov): 1200 × 630 con la portada, la píldora y el
+// titular, hecha con código por scripts/imagen_compartir_radar.py en
+// public/images/radar-compartir/<slug>.jpg. Si aún no existe, se usa la
+// portada tal cual.
+const slug = entry.data.slug ?? entry.id;
+const compartir = `/images/radar-compartir/${slug}.jpg`;
+const imagenSocial = existsSync(`${process.cwd()}/public${compartir}`) ? compartir : image.src;
 const cuerpo = cajasRadar(await Astro.slots.render('default'));
 const nivel = NIVELES_EVIDENCIA[nivelEvidencia as string];
 const fecha = (fechaNoticia ?? date).toLocaleDateString('es-ES', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Europe/Madrid' });
@@ -38,6 +47,7 @@ const newsArticleJsonLd = {
   '@type': 'NewsArticle',
   headline: title,
   description,
+  image: new URL(imagenSocial, Astro.site).href,
   datePublished: date.toISOString(),
   dateModified: (updated ?? date).toISOString(),
   author: {
@@ -47,7 +57,7 @@ const newsArticleJsonLd = {
 };
 ---
 
-<BaseLayout title={seo?.title ?? title} description={seo?.description ?? description}>
+<BaseLayout title={seo?.title ?? title} description={seo?.description ?? description} image={imagenSocial}>
   <script type="application/ld+json" set:html={JSON.stringify(newsArticleJsonLd)} is:inline />
   <article class="radar-post">
     <div class="radar-cabecera">
@@ -55,6 +65,10 @@ const newsArticleJsonLd = {
       <span class="icono-radar" aria-hidden="true" set:html={radar.svg} />
     </div>
     <h1>{titular ?? title}</h1>
+
+    <!-- Portada entre el titular y la primera caja (3 nov, pedido de la
+         usuaria), con el mismo radio que las cajas. -->
+    <Image class="portada" src={image} alt={imageAlt} widths={[640, 920, 1400]} sizes="(max-width: 960px) 100vw, 920px" loading="eager" fetchpriority="high" />
 
     <div class="cuerpo">
       <Fragment set:html={cuerpo} />
@@ -121,6 +135,15 @@ const newsArticleJsonLd = {
     color: #6c2f50;
     text-align: center;
     margin: 0 0 30px;
+  }
+  .portada {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 20px;
+    margin: 0 0 40px;
   }
   /* Cajas: radio 20px, fondo lila rgb(232,158,255) al 23% y malva
      rgb(172,110,193) al 15%, alternando; 40px entre cajas. */
