@@ -1,0 +1,131 @@
+{
+ "_tipo": "foto",
+ "estilo-de-vida-disbiosis-intestinal": {
+  "blog-cover": {
+   "aspect": "16:9",
+   "prompt": "Photorealistic editorial lifestyle photograph, natural warm daylight, soft shallow depth of field, bright Mediterranean kitchen with plants and natural materials, muted earthy tones. A Spanish woman around 45 years old wearing a sage green linen shirt prepares a bowl with colourful vegetables, chickpeas and natural yogurt at the kitchen counter in the morning light, relaxed smile. Natural look. No readable text, no logos, no watermark."
+  },
+  "blog-imagen-1": {
+   "aspect": "9:16",
+   "prompt": "Vertical editorial health infographic in Spanish, soft beige background, clean modern design. Title at the top: 'Señales de disbiosis'. A woman around 45 with her hand on her bloated belly at the bottom. Six rounded white boxes with small simple icons stacked vertically, with this exact Spanish text: 'Hinchazón y gases', 'Estreñimiento o diarrea', 'Digestiones pesadas', 'Cansancio sin causa', 'Antojos de dulce', 'Problemas de piel'. Correct Spanish spelling with accents. No other text, no logos, no watermark."
+  },
+  "blog-imagen-2": {
+   "aspect": "9:16",
+   "prompt": "Vertical editorial health infographic in Spanish, soft beige background, clean modern design. Title at the top: 'Hábitos que desequilibran tu microbiota'. A tired woman around 45 sitting at a desk with a coffee at the bottom. Six rounded white boxes with small simple icons stacked vertically, with this exact Spanish text: 'Poca fibra y variedad', 'Estrés crónico', 'Dormir poco', 'Pasar el día sentada', 'Alcohol y tabaco', 'Comer deprisa'. Correct Spanish spelling with accents. No other text, no logos, no watermark."
+  }
+ },
+ "fatiga-ciclo-menstrual": {
+  "blog-cover": {
+   "aspect": "16:9",
+   "prompt": "Photorealistic editorial lifestyle photograph, natural warm daylight, soft shallow depth of field, bright living room with plants and natural materials, muted earthy tones. A Spanish woman around 40 years old resting on the sofa under a soft knitted blanket, holding a cup of hot herbal tea with both hands, tired but calm expression. Natural look. No readable text, no logos, no watermark."
+  },
+  "blog-imagen-1": {
+   "aspect": "9:16",
+   "prompt": "Vertical editorial health infographic in Spanish, soft beige background, clean modern design. Title at the top: 'Tu energía en cada fase del ciclo'. A simple circular cycle diagram with a woman around 40 at the bottom. Four rounded white boxes with small simple icons stacked vertically, with this exact Spanish text: 'Regla: energía baja', 'Folicular: energía en subida', 'Ovulación: tu mejor momento', 'Lútea: más cansancio y hambre'. Correct Spanish spelling with accents. No other text, no logos, no watermark."
+  },
+  "blog-imagen-2": {
+   "aspect": "9:16",
+   "prompt": "Vertical editorial health infographic in Spanish, soft beige background, clean modern design. Title at the top: '¿Te falta hierro?'. A tired pale woman around 40 climbing stairs at the bottom. Five rounded white boxes with small simple icons stacked vertically, with this exact Spanish text: 'Cansancio todo el mes', 'Falta de aire al subir escaleras', 'Caída del pelo y uñas frágiles', 'Piernas inquietas', 'Frío en manos y pies'. Correct Spanish spelling with accents. No other text, no logos, no watermark."
+  }
+ },
+ "mindfulness-para-principiantes": {
+  "blog-cover": {
+   "aspect": "16:9",
+   "prompt": "Photorealistic editorial lifestyle photograph, natural warm daylight, soft shallow depth of field, calm bright bedroom by a window with plants and natural materials, muted earthy tones. A Spanish woman around 45 years old wearing a soft grey jumper sits by the window with her eyes closed and her hands resting on her lap, breathing calmly in the early morning light. Natural look. No readable text, no logos, no watermark."
+  },
+  "blog-imagen-1": {
+   "aspect": "9:16",
+   "prompt": "Vertical editorial wellbeing infographic in Spanish, soft beige background, clean modern design. Title at the top: 'Beneficios del mindfulness'. A serene woman around 45 sitting cross-legged at the bottom. Five rounded white boxes with small simple icons stacked vertically, with this exact Spanish text: 'Menos estrés y ansiedad', 'Duermes mejor', 'Más atención', 'Mejor relación con el dolor', 'Comes con más calma'. Correct Spanish spelling with accents. No other text, no logos, no watermark."
+  },
+  "blog-imagen-2": {
+   "aspect": "9:16",
+   "prompt": "Vertical editorial wellbeing infographic in Spanish, soft beige background, clean modern design. Title at the top: 'Obstáculos al empezar'. A woman around 45 smiling with a cup of coffee at the bottom. Four rounded white boxes with small simple icons stacked vertically, with this exact Spanish text: 'No puedo dejar de pensar: vuelve', 'No tengo tiempo: 3 minutos', 'Me pongo nerviosa: ojos abiertos', 'No noto nada: dale semanas'. Correct Spanish spelling with accents. No other text, no logos, no watermark."
+  }
+ },
+ "receta-espaguetis-calabacin-pesto-pollo": {
+  "blog-ingredientes": {
+   "aspect": "4:3",
+   "prompt": "Delicate watercolour and fine ink illustration painted directly on a pure white background that fills the whole image edge to edge, no paper sheet, no frame, no border, no shadow, soft natural colours, ingredients arranged neatly and spaced apart across the whole image: two green courgettes, a raw chicken breast on a small board, a few cherry tomatoes on the vine, a bunch of fresh basil leaves, a small bowl of pine nuts, a wedge of parmesan cheese, a garlic clove, half a lemon and a bottle of olive oil. Cookbook style. No text, no labels, no watermark."
+  },
+  "blog-paso-1": {
+   "aspect": "4:3",
+   "prompt": "Photorealistic cooking photograph, natural daylight, rustic Mediterranean kitchen: freshly spiralized courgette noodles in a metal colander sprinkled with salt, a spiralizer beside it on the counter. No text, no logos, no watermark."
+  },
+  "blog-paso-2": {
+   "aspect": "4:3",
+   "prompt": "Photorealistic cooking photograph, natural daylight, rustic Mediterranean kitchen: bright green homemade basil pesto just blended in a blender jar, a small bowl of toasted pine nuts and fresh basil leaves beside it. No text, no logos, no watermark."
+  },
+  "blog-paso-3": {
+   "aspect": "4:3",
+   "prompt": "Photorealistic cooking photograph, natural daylight, rustic Mediterranean kitchen: golden grilled chicken breast fillets in a frying pan, some already sliced into strips on a wooden board beside the pan. No text, no logos, no watermark."
+  },
+  "blog-resultado": {
+   "aspect": "16:9",
+   "prompt": "Photorealistic food photograph, natural window light, rustic wooden table: a white plate of courgette spaghetti coated in green basil pesto, topped with strips of grilled chicken, halved cherry tomatoes and toasted pine nuts, a fork beside it. No text, no logos, no watermark."
+  }
+ },
+ "alimentacion-poco-variada-carencias-micronutrientes": {
+  "blog-cover": {
+   "aspect": "16:9",
+   "prompt": "Photorealistic editorial lifestyle photograph, natural warm daylight, soft shallow depth of field, sunny Spanish fresh produce market with plants and natural materials, muted earthy tones. A Spanish woman around 40 years old in a denim shirt choosing colourful vegetables and fruit at a market stall, holding a cloth shopping bag, curious smile. Natural look. No readable text, no logos, no watermark."
+  },
+  "blog-imagen-1": {
+   "aspect": "9:16",
+   "prompt": "Vertical editorial nutrition infographic in Spanish, soft beige background, clean modern design. Title at the top: 'Por qué aparecen las carencias'. A woman around 40 looking at the same plate every day at the bottom. Five rounded white boxes with small simple icons stacked vertically, with this exact Spanish text: 'Comer siempre lo mismo', 'Quitar grupos de alimentos', 'Dietas muy bajas en calorías', 'Muchos ultraprocesados', 'Poca verdura y legumbre'. Correct Spanish spelling with accents. No other text, no logos, no watermark."
+  },
+  "blog-imagen-2": {
+   "aspect": "9:16",
+   "prompt": "Vertical editorial nutrition infographic in Spanish, soft beige background, clean modern design. Title at the top: 'Carencias más frecuentes en la mujer'. A colourful plate of varied food at the bottom. Six rounded white boxes with small simple icons stacked vertically, with this exact Spanish text: 'Hierro', 'Vitamina D', 'Vitamina B12', 'Magnesio', 'Yodo', 'Calcio'. Correct Spanish spelling with accents. No other text, no logos, no watermark."
+  }
+ },
+ "sofocos-perimenopausia": {
+  "blog-cover": {
+   "aspect": "16:9",
+   "prompt": "Photorealistic editorial lifestyle photograph, natural warm daylight, soft shallow depth of field, bright living room with plants and natural materials, muted earthy tones. A Spanish woman around 45 years old fanning herself with her hand during a hot flush, slightly flushed cheeks, a glass of water on the coffee table, wearing a light cotton blouse. Natural look. No readable text, no logos, no watermark."
+  },
+  "blog-imagen-1": {
+   "aspect": "9:16",
+   "prompt": "Vertical editorial health infographic in Spanish, soft beige background, clean modern design. Title at the top: 'Por qué aparecen los sofocos'. A woman around 45 with a thermometer icon at the bottom. Four rounded white boxes with small simple icons stacked vertically, with this exact Spanish text: 'Los estrógenos suben y bajan', 'El termostato del cerebro se vuelve sensible', 'Un poco de calor parece demasiado', 'El cuerpo suda para enfriarse'. Correct Spanish spelling with accents. No other text, no logos, no watermark."
+  },
+  "blog-imagen-2": {
+   "aspect": "9:16",
+   "prompt": "Vertical editorial health infographic in Spanish, soft beige background, clean modern design. Title at the top: 'Qué desencadena los sofocos'. A woman around 45 writing in a small notebook at the bottom. Six rounded white boxes with small simple icons stacked vertically, with this exact Spanish text: 'Calor y ropa de abrigo', 'Alcohol', 'Picante y bebidas calientes', 'Cafeína', 'Estrés', 'Tabaco'. Correct Spanish spelling with accents. No other text, no logos, no watermark."
+  }
+ },
+ "sueno-regular-recuperar-energia": {
+  "blog-cover": {
+   "aspect": "16:9",
+   "prompt": "Photorealistic editorial lifestyle photograph, natural warm daylight, soft shallow depth of field, bright bedroom with plants and natural materials, muted earthy tones. A Spanish woman around 45 years old waking up rested, stretching her arms next to the window with soft morning light coming in, wearing light cotton pyjamas, gentle smile. Natural look. No readable text, no logos, no watermark."
+  },
+  "blog-imagen-1": {
+   "aspect": "9:16",
+   "prompt": "Vertical editorial health infographic in Spanish, soft beige background, clean modern design. Title at the top: 'El jet lag social'. A sleepy woman around 45 with an alarm clock at the bottom. Five rounded white boxes with small simple icons stacked vertically, with this exact Spanish text: 'Lunes de cansancio', 'Más hambre y antojos', 'Peor ánimo', 'Te cuesta dormir el domingo', 'Máximo una hora de diferencia'. Correct Spanish spelling with accents. No other text, no logos, no watermark."
+  },
+  "blog-imagen-2": {
+   "aspect": "9:16",
+   "prompt": "Vertical editorial health infographic in Spanish, soft beige background, clean modern design. Title at the top: 'Cómo te afecta dormir a deshoras'. A tired woman around 45 yawning at the bottom. Five rounded white boxes with small simple icons stacked vertically, with this exact Spanish text: 'Te cuesta arrancar', 'Más hambre', 'Peor glucosa', 'Más irritabilidad', 'Cortisol alto por la noche'. Correct Spanish spelling with accents. No other text, no logos, no watermark."
+  }
+ },
+ "receta-sopa-miso-verduras-tofu": {
+  "blog-ingredientes": {
+   "aspect": "4:3",
+   "prompt": "Delicate watercolour and fine ink illustration painted directly on a pure white background that fills the whole image edge to edge, no paper sheet, no frame, no border, no shadow, soft natural colours, ingredients arranged neatly and spaced apart across the whole image: a small bowl of light miso paste, a block of firm tofu, a few shiitake mushrooms, two small heads of pak choi, a carrot, two spring onions, a small bowl of dried wakame seaweed, a piece of fresh ginger root and a small bowl of sesame seeds. Cookbook style. No text, no labels, no watermark."
+  },
+  "blog-paso-1": {
+   "aspect": "4:3",
+   "prompt": "Photorealistic cooking photograph, natural daylight, rustic Mediterranean kitchen: a wooden chopping board with sliced shiitake mushrooms, thin carrot sticks, chopped pak choi, sliced spring onion and small cubes of tofu. No text, no logos, no watermark."
+  },
+  "blog-paso-2": {
+   "aspect": "4:3",
+   "prompt": "Photorealistic cooking photograph, natural daylight, rustic Mediterranean kitchen: a pot of steaming clear broth with shiitake mushrooms, carrot sticks and pak choi simmering. No text, no logos, no watermark."
+  },
+  "blog-paso-3": {
+   "aspect": "4:3",
+   "prompt": "Photorealistic cooking photograph, natural daylight, rustic Mediterranean kitchen: light miso paste being dissolved with a spoon in a ladle of hot broth held over the pot. No text, no logos, no watermark."
+  },
+  "blog-resultado": {
+   "aspect": "16:9",
+   "prompt": "Photorealistic food photograph, natural window light, rustic wooden table: a ceramic bowl of miso soup with tofu cubes, shiitake mushrooms, pak choi, carrot, wakame seaweed and sliced green spring onion, sprinkled with sesame seeds, chopsticks and a spoon beside it. No text, no logos, no watermark."
+  }
+ }
+}

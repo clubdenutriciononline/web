@@ -66,7 +66,14 @@ const ICONOS_POR_TEMA: [RegExp, Icono | Icono[]][] = [
   // Tanda 4 (4 dic): alarma y levantarse, báscula, ropa, cómo te hablas.
   [/alarma|despertador|lev[aá]ntarte/, iconos.despertador],
   [/b[aá]scula|te pesas|pes[aá]rte/, iconos.bascula],
-  [/viste|ropa/, iconos.espejo],
+  [/v[ií]ste|ropa/, iconos.espejo],
+  // Tanda 5 (4 dic): hierro con vitamina C es comida, no suplemento; la
+  // respiración va antes que «despacio» (masticar); colores del plato;
+  // darse permiso.
+  [/hierro y vitamina/, iconos.cestaComida],
+  [/respira/, iconos.meditacion],
+  [/colores/, iconos.zanahoria],
+  [/permiso|bajar el ritmo/, iconos.corazon],
   [/c[oó]mo te hablas/, iconos.cerebroIdeas],
   [/[uú]ltima hora|antes de dormir/, iconos.luna],
   [/az[uú]car|dulce|harina/, iconos.piruleta],

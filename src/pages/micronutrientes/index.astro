@@ -38,7 +38,8 @@ import area4VitaminaB12 from './_images/area-4-vitamina-b12.jpg';
 const propios = ['macronutrientes-y-micronutrientes', 'cuando-tomar-agua-mejores-momentos', '10-beneficios-de-beber-agua-con-limon'];
 const articulos = pickRelacionados(
   await getCollection('blog'),
-  (p) => propios.includes(p.data.slug ?? p.id),
+  // Y las entradas nuevas de su categoría (tanda 5, 4 dic: la 55).
+  (p) => propios.includes(p.data.slug ?? p.id) || p.data.category === 'nutricion/micronutrientes',
   3,
   (p) => p.data.category.startsWith('nutricion'),
 );
