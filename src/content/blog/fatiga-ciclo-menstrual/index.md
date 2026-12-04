@@ -60,7 +60,7 @@ No eres la misma mujer todo el mes
 
 Saber en qué fase estás te ayuda a organizarte: dejar para la fase folicular lo que más energía exige y darte más margen en los días previos a la regla. Una aplicación o un calendario para apuntar tu ciclo y cómo te sientes es muy útil.
 
-Además, en la fase lútea el cuerpo gasta algo más de energía y la temperatura sube unas décimas, lo que explica parte del hambre y del sueño de esos días. No es falta de fuerza de voluntad: es fisiología.
+Además, la duración de cada fase cambia de una mujer a otra, y también de un mes a otro: el estrés, los viajes o una mala racha de sueño pueden adelantar o retrasar los días de bajón.
 
 Si tu cansancio sigue este patrón y mejora cuando acaba la regla, lo más probable es que sea hormonal y que los consejos que verás más abajo te ayuden. Si no mejora nunca, hay que buscar otras causas, y la primera es el hierro.
 

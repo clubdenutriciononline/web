@@ -81,7 +81,7 @@ Apuntar durante dos o tres semanas cuándo aparecen y qué estabas haciendo te a
 
 No hace falta renunciar a todo: muchas mujeres descubren que solo dos o tres cosas les afectan de verdad. Ese registro también es muy útil si acabas consultando, porque ayuda a tu médico a valorar la frecuencia y la intensidad de los sofocos.
 
-Ten en cuenta también algunos medicamentos, que pueden provocarlos o empeorarlos como efecto secundario. Si los sofocos empezaron a la vez que un tratamiento nuevo, coméntalo en la consulta antes de dejarlo.
+Los desencadenantes también cambian con el tiempo: lo que hoy te provoca un sofoco puede dejar de afectarte dentro de unos meses, y al revés. Por eso merece la pena repetir el registro de vez en cuando.
 
 ![](imagen-2.jpg)
 
