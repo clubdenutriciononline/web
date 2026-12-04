@@ -1,0 +1,131 @@
+{
+ "_tipo": "foto",
+ "cortisol-alto-romper-circulo-estres": {
+  "blog-cover": {
+   "aspect": "16:9",
+   "prompt": "Photorealistic editorial lifestyle photograph, natural warm daylight, soft shallow depth of field, calm bright living room with plants and natural materials, muted earthy tones. A Spanish woman around 45 years old wearing a soft oatmeal knitted jumper sits by the window holding a cup of herbal tea with both hands, eyes half closed, breathing calmly after a busy day, a closed laptop beside her. Natural look. No readable text, no logos, no watermark."
+  },
+  "blog-imagen-1": {
+   "aspect": "9:16",
+   "prompt": "Vertical editorial health infographic in Spanish, soft beige background, clean modern design. Title at the top: 'El círculo del cortisol'. In the centre a realistic tired woman around 45 holding her head. Five rounded white label boxes with small simple icons connected by thin arrows in a circle, with this exact Spanish text: 'Estrés constante', 'Cortisol alto', 'Duermes peor', 'Antojos de dulce', 'Más estrés'. Correct Spanish spelling with accents. No other text, no logos, no watermark."
+  },
+  "blog-imagen-2": {
+   "aspect": "9:16",
+   "prompt": "Vertical editorial health infographic in Spanish, soft beige background, clean modern design. Title at the top: 'Cómo romper el círculo'. A calm woman around 45 walking outdoors in morning light at the bottom. Five rounded white boxes with small simple icons stacked vertically, with this exact Spanish text: 'Horario de sueño fijo', 'Luz por la mañana', 'Proteína en el desayuno', 'Pausas para respirar', 'Aprende a decir que no'. Correct Spanish spelling with accents. No other text, no logos, no watermark."
+  }
+ },
+ "baja-autoestima-corporal-como-reconocerla": {
+  "blog-cover": {
+   "aspect": "16:9",
+   "prompt": "Photorealistic editorial lifestyle photograph, natural warm daylight, soft shallow depth of field, bright bedroom with plants and natural materials, muted earthy tones. A Spanish woman around 40 years old in a cream blouse looks at herself in a full-length mirror with a thoughtful, slightly insecure expression, holding a cardigan in her hand. Natural look. No readable text, no logos, no watermark."
+  },
+  "blog-imagen-1": {
+   "aspect": "9:16",
+   "prompt": "Vertical editorial wellbeing infographic in Spanish, soft beige background, clean modern design. Title at the top: 'Señales de baja autoestima corporal'. A woman around 40 hiding behind a large cardigan at the bottom. Five rounded white boxes with small simple icons stacked vertically, with this exact Spanish text: 'Evitas las fotos', 'Te comparas', 'Escondes tu cuerpo', 'Dejas de hacer planes', 'Te hablas mal'. Correct Spanish spelling with accents. No other text, no logos, no watermark."
+  },
+  "blog-imagen-2": {
+   "aspect": "9:16",
+   "prompt": "Vertical editorial wellbeing infographic in Spanish, soft beige background, clean modern design. Title at the top: 'Empieza a tratarte mejor'. A smiling woman around 40 stretching her arms freely outdoors at the bottom. Five rounded white boxes with small simple icons stacked vertically, with this exact Spanish text: 'Escucha cómo te hablas', 'Fíjate en lo que haces', 'Limpia tus redes', 'Viste tu cuerpo de hoy', 'Muévete por placer'. Correct Spanish spelling with accents. No other text, no logos, no watermark."
+  }
+ },
+ "cuanta-proteina-en-cada-comida": {
+  "blog-cover": {
+   "aspect": "16:9",
+   "prompt": "Photorealistic editorial lifestyle photograph, natural warm daylight, soft shallow depth of field, bright Mediterranean kitchen with plants and natural materials, muted earthy tones. A Spanish woman around 40 years old wearing a mustard cotton shirt serves a plate with two fried eggs, chickpeas and sautéed spinach at the kitchen counter, relaxed smile. Natural look. No readable text, no logos, no watermark."
+  },
+  "blog-imagen-1": {
+   "aspect": "9:16",
+   "prompt": "Vertical editorial nutrition infographic in Spanish, soft beige background, clean modern design. Title at the top: '25-30 g de proteína en cada comida'. Three simple plates in a row, labelled with small text 'Desayuno', 'Comida', 'Cena'. Five rounded white boxes with small simple icons stacked vertically, with this exact Spanish text: '2 huevos + queso fresco', 'Lentejas + huevo duro', 'Salmón 120 g', 'Pollo 120 g', 'Yogur skyr + nueces'. Correct Spanish spelling with accents. No other text, no logos, no watermark."
+  },
+  "blog-imagen-2": {
+   "aspect": "9:16",
+   "prompt": "Vertical editorial nutrition infographic in Spanish, soft beige background, clean modern design. Title at the top: 'Cuánta proteína al día'. A woman around 45 lifting a light dumbbell at the bottom. Four rounded white boxes with small simple icons stacked vertically, with this exact Spanish text: 'Mínimo 0,8 g por kilo', 'Desde los 40: 1-1,2 g por kilo', 'Repártela en 3 comidas', 'Empieza por el desayuno'. Correct Spanish spelling with accents. No other text, no logos, no watermark."
+  }
+ },
+ "receta-ensalada-templada-lentejas-espinacas-nueces": {
+  "blog-ingredientes": {
+   "aspect": "4:3",
+   "prompt": "Delicate watercolour and fine ink illustration painted directly on a pure white background that fills the whole image edge to edge, no paper sheet, no frame, no border, no shadow, soft natural colours, ingredients arranged neatly and spaced apart across the whole image: a small bowl of dry brown lentils, a bunch of fresh spinach leaves, a handful of walnuts, a red onion, a red bell pepper, a few cherry tomatoes on the vine, a block of feta cheese, a bottle of olive oil, a small bottle of apple cider vinegar, a small jar of Dijon mustard, a small bowl of ground cumin and a bay leaf. Cookbook style. No text, no labels, no watermark."
+  },
+  "blog-paso-1": {
+   "aspect": "4:3",
+   "prompt": "Photorealistic cooking photograph, natural daylight, rustic Mediterranean kitchen: freshly cooked brown lentils draining in a metal colander over the sink, steam rising, a bay leaf on top. No text, no logos, no watermark."
+  },
+  "blog-paso-2": {
+   "aspect": "4:3",
+   "prompt": "Photorealistic cooking photograph, natural daylight, rustic Mediterranean kitchen: a frying pan with sliced red onion and red bell pepper strips sautéing in olive oil, a small plate of toasted walnuts beside the pan. No text, no logos, no watermark."
+  },
+  "blog-paso-3": {
+   "aspect": "4:3",
+   "prompt": "Photorealistic cooking photograph, natural daylight, rustic Mediterranean kitchen: warm cooked lentils being mixed with fresh spinach leaves in the frying pan with a wooden spoon, the spinach just starting to wilt. No text, no logos, no watermark."
+  },
+  "blog-resultado": {
+   "aspect": "16:9",
+   "prompt": "Photorealistic food photograph, natural window light, rustic wooden table: a ceramic bowl of warm lentil salad with wilted spinach, sautéed red pepper and red onion, halved cherry tomatoes, toasted walnuts and crumbled feta cheese, glossy with mustard vinaigrette, a fork beside it. No text, no logos, no watermark."
+  }
+ },
+ "mala-alimentacion-equilibrio-hormonal": {
+  "blog-cover": {
+   "aspect": "16:9",
+   "prompt": "Photorealistic editorial lifestyle photograph, natural warm daylight, soft shallow depth of field, modern office with plants and natural materials, muted earthy tones. A Spanish woman around 40 years old wearing a navy blouse eats a sandwich in a hurry in front of her computer screen, looking tired, a coffee cup and a packet of biscuits on the desk. Natural look. No readable text, no logos, no watermark."
+  },
+  "blog-imagen-1": {
+   "aspect": "9:16",
+   "prompt": "Vertical editorial health infographic in Spanish, soft beige background, clean modern design. Title at the top: 'Lo que comes y tus hormonas'. In the centre a realistic woman figure around 40 with soft glowing points on the head, neck, abdomen and pelvis. Five rounded white boxes with small simple icons stacked vertically, with this exact Spanish text: 'Insulina', 'Cortisol', 'Estrógenos', 'Tiroides', 'Hambre y saciedad'. Correct Spanish spelling with accents. No other text, no logos, no watermark."
+  },
+  "blog-imagen-2": {
+   "aspect": "9:16",
+   "prompt": "Vertical editorial nutrition infographic in Spanish, soft beige background, clean modern design. Title at the top: 'Come para tus hormonas'. A balanced plate with vegetables, salmon, lentils and olive oil at the bottom. Five rounded white boxes with small simple icons stacked vertically, with this exact Spanish text: 'Proteína en cada comida', 'Hidratos con fibra', 'Grasas saludables', 'Medio plato de verduras', 'Horarios regulares'. Correct Spanish spelling with accents. No other text, no logos, no watermark."
+  }
+ },
+ "cuesta-arrancar-por-la-manana": {
+  "blog-cover": {
+   "aspect": "16:9",
+   "prompt": "Photorealistic editorial lifestyle photograph, natural warm daylight, soft shallow depth of field, bright bedroom with linen curtains and plants, muted earthy tones. A Spanish woman around 40 years old in comfortable pyjamas sits on the edge of her bed in the morning, stretching her arms with a sleepy expression, soft sunlight coming through the window. Natural look. No readable text, no logos, no watermark."
+  },
+  "blog-imagen-1": {
+   "aspect": "9:16",
+   "prompt": "Vertical editorial wellbeing infographic in Spanish, soft beige background, clean modern design. Title at the top: 'Lo que te quita energía por la mañana'. A sleepy woman around 40 reaching for her phone in bed at the bottom. Five rounded white boxes with small simple icons stacked vertically, with this exact Spanish text: 'Horarios irregulares', 'Pantallas hasta tarde', 'Cenas copiosas', 'Café por la tarde', 'Posponer la alarma'. Correct Spanish spelling with accents. No other text, no logos, no watermark."
+  },
+  "blog-imagen-2": {
+   "aspect": "9:16",
+   "prompt": "Vertical editorial wellbeing infographic in Spanish, soft beige background, clean modern design. Title at the top: 'Tu mañana con energía'. A smiling woman around 40 opening the window blinds to bright morning light at the bottom. Five rounded white boxes with small simple icons stacked vertically, with this exact Spanish text: 'Hora fija para levantarte', 'Luz nada más despertar', 'Un vaso de agua', '5 minutos de movimiento', 'Desayuno con proteína'. Correct Spanish spelling with accents. No other text, no logos, no watermark."
+  }
+ },
+ "empezar-ayuno-intermitente-12-16-horas": {
+  "blog-cover": {
+   "aspect": "16:9",
+   "prompt": "Photorealistic editorial lifestyle photograph, natural warm daylight, soft shallow depth of field, bright Mediterranean kitchen with plants and natural materials, muted earthy tones. A Spanish woman around 45 years old wearing a sage-green jumper holds a cup of herbal tea in the morning and looks calmly at a paper wall calendar, an empty plate and a glass of water on the counter. Natural look. No readable text, no logos, no watermark."
+  },
+  "blog-imagen-1": {
+   "aspect": "9:16",
+   "prompt": "Vertical editorial nutrition infographic in Spanish, soft beige background, clean modern design. Title at the top: 'De 12 a 16 horas en 4 semanas'. A simple clock icon at the top under the title. Four rounded white boxes with small simple icons stacked vertically, with this exact Spanish text: 'Semana 1: 12 horas', 'Semana 2: 14 horas', 'Semana 3: 15 horas', 'Semana 4: 16 horas'. Correct Spanish spelling with accents. No other text, no logos, no watermark."
+  },
+  "blog-imagen-2": {
+   "aspect": "9:16",
+   "prompt": "Vertical editorial nutrition infographic in Spanish, soft beige background, clean modern design. Title at the top: 'Qué tomar durante el ayuno'. A glass of water, a cup of tea and a cup of black coffee at the bottom. Five rounded white boxes with small simple icons stacked vertically, with this exact Spanish text: 'Agua', 'Infusiones sin azúcar', 'Café solo', 'Té sin azúcar', 'Rompe con proteína'. Correct Spanish spelling with accents. No other text, no logos, no watermark."
+  }
+ },
+ "receta-ensalada-pollo-quinoa-aguacate": {
+  "blog-ingredientes": {
+   "aspect": "4:3",
+   "prompt": "Delicate watercolour and fine ink illustration painted directly on a pure white background that fills the whole image edge to edge, no paper sheet, no frame, no border, no shadow, soft natural colours, ingredients arranged neatly and spaced apart across the whole image: a small bowl of uncooked quinoa, a raw chicken breast on a small board, two avocados (one halved), a few cherry tomatoes, a cucumber, half a red onion, a handful of rocket leaves, a small bowl of pumpkin seeds, a lime, a bottle of olive oil, a small bowl of sweet paprika and a bunch of fresh coriander. Cookbook style. No text, no labels, no watermark."
+  },
+  "blog-paso-1": {
+   "aspect": "4:3",
+   "prompt": "Photorealistic cooking photograph, natural daylight, rustic Mediterranean kitchen: freshly cooked fluffy quinoa being separated with a fork in a wide ceramic dish, steam rising. No text, no logos, no watermark."
+  },
+  "blog-paso-2": {
+   "aspect": "4:3",
+   "prompt": "Photorealistic cooking photograph, natural daylight, rustic Mediterranean kitchen: chicken breast fillets seasoned with paprika and cumin browning on a hot grill pan, a halved lime beside it. No text, no logos, no watermark."
+  },
+  "blog-paso-3": {
+   "aspect": "4:3",
+   "prompt": "Photorealistic cooking photograph, natural daylight, rustic Mediterranean kitchen: a wooden board with halved cherry tomatoes, diced cucumber, thinly sliced red onion and sliced avocado, and a small pan of toasting pumpkin seeds. No text, no logos, no watermark."
+  },
+  "blog-resultado": {
+   "aspect": "16:9",
+   "prompt": "Photorealistic food photograph, natural window light, rustic wooden table: a wide bowl of quinoa salad with sliced grilled paprika chicken, fanned avocado slices, halved cherry tomatoes, cucumber, red onion, rocket, toasted pumpkin seeds and fresh coriander, a lime wedge on the side. No text, no logos, no watermark."
+  }
+ }
+}

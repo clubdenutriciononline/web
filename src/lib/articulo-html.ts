@@ -63,6 +63,11 @@ type Icono = { svg: string };
 const ICONOS_POR_TEMA: [RegExp, Icono | Icono[]][] = [
   [/pantalla|m[oó]vil|tecnolog|digital|redes/, iconos.movil],
   [/respuesta|l[ií]mite|decir que no/, iconos.manoAlto],
+  // Tanda 4 (4 dic): alarma y levantarse, báscula, ropa, cómo te hablas.
+  [/alarma|despertador|lev[aá]ntarte/, iconos.despertador],
+  [/b[aá]scula|te pesas|pes[aá]rte/, iconos.bascula],
+  [/viste|ropa/, iconos.espejo],
+  [/c[oó]mo te hablas/, iconos.cerebroIdeas],
   [/[uú]ltima hora|antes de dormir/, iconos.luna],
   [/az[uú]car|dulce|harina/, iconos.piruleta],
   [/hambre|saciedad/, iconos.estomago],
