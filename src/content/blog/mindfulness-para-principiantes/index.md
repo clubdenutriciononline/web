@@ -64,7 +64,7 @@ Los estudios muestran que la práctica regular de mindfulness puede ayudar a:
 
 No es una solución mágica ni sustituye a un tratamiento médico o psicológico cuando hace falta, pero es una herramienta útil, barata y al alcance de cualquiera.
 
-Parte de estos efectos se explican porque la práctica regular calma el sistema de alerta del cuerpo: baja la frecuencia cardiaca, la respiración se hace más lenta y el [cortisol](/cortisol/) tiende a bajar.
+Parte de estos efectos se explican porque la práctica regular calma el sistema de alerta del cuerpo: baja la frecuencia cardiaca, la respiración se hace más lenta y el cortisol tiende a bajar.
 
 Con el tiempo, además, aprendes a darte cuenta antes de cuándo entras en modo alerta: notas la mandíbula apretada o la respiración corta y puedes parar a tiempo, en lugar de descubrirlo al final del día.
 
