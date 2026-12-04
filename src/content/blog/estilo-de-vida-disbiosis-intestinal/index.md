@@ -62,7 +62,7 @@ La disbiosis no siempre da síntomas claros, pero estas son las señales más fr
 
 Estos síntomas pueden tener muchas causas, así que no sirven para diagnosticarse. Si aparecen **sangre en las heces, pérdida de peso sin motivo, fiebre, dolor que te despierta por la noche o anemia**, consulta con tu médico sin esperar. Tienes más sobre el tema en [inflamación intestinal: síntomas y causas](/inflamacion-intestinal-sintomas-causas-tratamiento-natural/).
 
-La buena noticia es que la microbiota responde deprisa a los cambios: en pocos días de comer distinto ya cambia su composición, y en unas semanas muchas mujeres notan menos hinchazón y un ritmo intestinal más regular. Por eso merece la pena mirar primero los hábitos del día a día.
+Además, cada persona tiene una microbiota distinta, así que dos mujeres con los mismos hábitos pueden notar molestias diferentes. Apuntar durante un par de semanas qué comes, cómo duermes y cómo está tu tripa te ayuda a ver qué te afecta más, y es muy útil si acabas consultando.
 
 ![](imagen-1.jpg)
 

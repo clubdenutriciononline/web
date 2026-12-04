@@ -81,7 +81,7 @@ Todo esto se suma: dormir mal sube el hambre, el hambre lleva a picar, el azúca
 
 Además, el sueño profundo es el momento en el que el cuerpo repara los tejidos, ordena lo que has aprendido y regula las defensas. Cuando los horarios cambian cada día, ese sueño profundo se reduce aunque pases las mismas horas en la cama.
 
-La buena noticia es que el cuerpo agradece enseguida la rutina: muchas personas notan en una o dos semanas que se despiertan con más facilidad y llegan a la tarde con más energía.
+Además, cuando el sueño es irregular, el cuerpo tiende a compensar con más café, más azúcar o siestas largas, que a su vez desajustan todavía más el reloj. Romper ese círculo empieza por la hora de levantarte.
 
 ![](imagen-2.jpg)
 

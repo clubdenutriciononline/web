@@ -66,7 +66,7 @@ No es una solución mágica ni sustituye a un tratamiento médico o psicológico
 
 Parte de estos efectos se explican porque la práctica regular calma el sistema de alerta del cuerpo: baja la frecuencia cardiaca, la respiración se hace más lenta y el [cortisol](/cortisol/) tiende a bajar.
 
-Y no hace falta mucho tiempo: en los estudios, los beneficios aparecen con prácticas cortas, de cinco a diez minutos, siempre que sean casi diarias. La constancia importa más que la duración.
+Con el tiempo, además, aprendes a darte cuenta antes de cuándo entras en modo alerta: notas la mandíbula apretada o la respiración corta y puedes parar a tiempo, en lugar de descubrirlo al final del día.
 
 ![](imagen-1.jpg)
 
