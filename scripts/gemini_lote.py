@@ -7,7 +7,7 @@ Uso:
 
 - Sube las imágenes de referencia una sola vez (Files API) y las cita en
   cada petición.
-- Modelo: Nano Banana 2 Lite, 1:1, 1K.
+- Modelo: gemini-3.1-flash-image, 2K (desde el 28 dic; antes Lite a 1K).
 - Fotos (18 oct): si el JSON lleva "_tipo": "foto", no se usan las imágenes
   de referencia y se usa el prompt fotográfico BASE_FOTO. Cada escena puede
   ser un texto o {"scene": ..., "aspect": "16:9"}.
@@ -18,7 +18,7 @@ Uso:
 """
 import base64, json, sys, time, urllib.request, urllib.error, os
 
-MODEL = 'gemini-3.1-flash-lite-image'
+MODEL = 'gemini-3.1-flash-image'  # 28 dic: modelo normal a 2K por Batch (unos 0,05 $ por imagen)
 API = 'https://generativelanguage.googleapis.com'
 REFS = [
     r'C:/Users/BeaMar/Documents/Negocios/CLUBDENUTRICIÓN/nueva web/src/pages/ciclo-menstrual/_images/icono-estres-ansiedad.jpg',
@@ -34,21 +34,10 @@ BASE_FOTO = ("Photorealistic editorial lifestyle photograph, natural warm daylig
 
 
 def key():
-    cfg = json.load(open(r'C:/Users/Proyectos/.claude.json', encoding='utf-8'))
-    def find(o):
-        if isinstance(o, dict):
-            for k, v in o.items():
-                if k == 'GEMINI_API_KEY' and isinstance(v, str):
-                    return v
-                r = find(v)
-                if r:
-                    return r
-        if isinstance(o, list):
-            for v in o:
-                r = find(v)
-                if r:
-                    return r
-    return find(cfg)
+    # Desde el 9 dic 2026 la clave está en C:/Users/Proyectos/.env (el MCP mcp-image se desinstaló).
+    for linea in open(r'C:/Users/Proyectos/.env', encoding='utf-8'):
+        if linea.strip().startswith('GEMINI_API_KEY'):
+            return linea.split('=', 1)[1].strip().strip('"').strip("'")
 
 
 KEY = key()
@@ -97,7 +86,7 @@ def enviar(escenas_path, estado_path):
                 prompt = (BASE_FOTO if foto else BASE).format(scene=scene)
             reqs.append({'request': {'contents': [{'parts': [{'text': prompt}] + refs}],
                                      'generation_config': {'response_modalities': ['IMAGE'],
-                                                           'image_config': {'aspect_ratio': aspect, 'image_size': '1K'}}},
+                                                           'image_config': {'aspect_ratio': aspect, 'image_size': '2K'}}},
                          'metadata': {'key': f'{page}|{k}'}})
     body = {'batch': {'display_name': f'causas-{time.strftime("%Y%m%d-%H%M")}', 'input_config': {'requests': {'requests': reqs}}}}
     d, _ = call(f'{API}/v1beta/models/{MODEL}:batchGenerateContent', body)

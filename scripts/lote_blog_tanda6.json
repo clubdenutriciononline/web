@@ -1,0 +1,131 @@
+{
+ "_tipo": "foto",
+ "genetica-metabolismo-cuanto-depende-de-ti": {
+  "blog-cover": {
+   "aspect": "16:9",
+   "prompt": "Photorealistic editorial lifestyle photograph, natural warm daylight, soft shallow depth of field, bright Mediterranean kitchen with plants and natural materials, muted earthy tones. A Spanish woman around 45 years old and her mother around 70 cooking a vegetable dish together at the counter, laughing, clear family resemblance, both in casual linen clothes. Natural look. No readable text, no logos, no watermark."
+  },
+  "blog-imagen-1": {
+   "aspect": "9:16",
+   "prompt": "Vertical editorial health infographic in Spanish, soft beige background, clean modern design. Title at the top: 'Qué influye en tu metabolismo'. A woman around 45 next to a simple DNA helix at the bottom. Five rounded white boxes with small simple icons stacked vertically, with this exact Spanish text: 'Genética', 'Masa muscular', 'Edad y hormonas', 'Sueño y estrés', 'Actividad diaria'. Correct Spanish spelling with accents. No other text, no logos, no watermark."
+  },
+  "blog-imagen-2": {
+   "aspect": "9:16",
+   "prompt": "Vertical editorial health infographic in Spanish, soft beige background, clean modern design. Title at the top: 'Lo que sí depende de ti'. A smiling woman around 45 holding a light dumbbell at the bottom. Five rounded white boxes with small simple icons stacked vertically, with this exact Spanish text: 'Entrenar fuerza', 'Proteína en cada comida', 'Moverte más cada día', 'Dormir bien', 'Evitar dietas extremas'. Correct Spanish spelling with accents. No other text, no logos, no watermark."
+  }
+ },
+ "diarrea-estrenimiento-microbiota-alterada": {
+  "blog-cover": {
+   "aspect": "16:9",
+   "prompt": "Photorealistic editorial lifestyle photograph, natural warm daylight, soft shallow depth of field, bright Mediterranean kitchen with plants and natural materials, muted earthy tones. A Spanish woman around 40 years old in a soft beige jumper drinking a glass of water at the kitchen counter, with a bowl of kiwis, a jar of kefir and a plate of vegetables beside her, calm expression, one hand resting on her belly. Natural look. No readable text, no logos, no watermark."
+  },
+  "blog-imagen-1": {
+   "aspect": "9:16",
+   "prompt": "Vertical editorial health infographic in Spanish, soft beige background, clean modern design. Title at the top: 'Señales de una microbiota alterada'. A woman around 40 with her hand on her belly at the bottom. Five rounded white boxes with small simple icons stacked vertically, with this exact Spanish text: 'Estreñimiento', 'Diarrea', 'Alternar los dos', 'Hinchazón y gases', 'Heces que cambian'. Correct Spanish spelling with accents. No other text, no logos, no watermark."
+  },
+  "blog-imagen-2": {
+   "aspect": "9:16",
+   "prompt": "Vertical editorial health infographic in Spanish, soft beige background, clean modern design. Title at the top: 'Qué altera tu ritmo intestinal'. A woman around 40 looking at a bowl of vegetables at the bottom. Six rounded white boxes with small simple icons stacked vertically, with this exact Spanish text: 'Poca fibra', 'Poca agua', 'Estrés', 'Antibióticos', 'Cambios hormonales', 'Pasar el día sentada'. Correct Spanish spelling with accents. No other text, no logos, no watermark."
+  }
+ },
+ "ejercicio-menopausia-que-tipo-conviene": {
+  "blog-cover": {
+   "aspect": "16:9",
+   "prompt": "Photorealistic editorial lifestyle photograph, natural warm daylight, soft shallow depth of field, bright home gym by a large window with plants and natural materials, muted earthy tones. A fit Spanish woman around 50 years old in comfortable sportswear lifting a pair of dumbbells with good posture, focused and confident, a yoga mat on the wooden floor. Natural look. No readable text, no logos, no watermark."
+  },
+  "blog-imagen-1": {
+   "aspect": "9:16",
+   "prompt": "Vertical editorial fitness infographic in Spanish, soft beige background, clean modern design. Title at the top: 'Qué te aporta cada ejercicio'. A woman around 50 doing a squat with dumbbells at the bottom. Five rounded white boxes with small simple icons stacked vertically, with this exact Spanish text: 'Fuerza: músculo y huesos', 'Cardio: corazón y ánimo', 'Impacto: huesos más fuertes', 'Equilibrio: menos caídas', 'Movilidad: menos rigidez'. Correct Spanish spelling with accents. No other text, no logos, no watermark."
+  },
+  "blog-imagen-2": {
+   "aspect": "9:16",
+   "prompt": "Vertical editorial fitness infographic in Spanish, soft beige background, clean modern design. Title at the top: 'Tu semana de ejercicio'. A woman around 50 walking briskly outdoors at the bottom. Five rounded white boxes with small simple icons stacked vertically, with this exact Spanish text: 'Fuerza: 2 o 3 días', 'Cardio: 150 minutos', 'Saltos suaves: 2 días', 'Equilibrio: cada día', 'Descanso: 1 o 2 días'. Correct Spanish spelling with accents. No other text, no logos, no watermark."
+  }
+ },
+ "receta-batido-proteinas-platano-cacahuete": {
+  "blog-ingredientes": {
+   "aspect": "4:3",
+   "prompt": "Delicate watercolour and fine ink illustration painted directly on a pure white background that fills the whole image edge to edge, no paper sheet, no frame, no border, no shadow, soft natural colours, ingredients arranged neatly and spaced apart across the whole image: two ripe bananas, a small jar of natural peanut butter, a glass bottle of milk, a small bowl of thick fresh cheese, a small bowl of rolled oats, two cinnamon sticks and a few ice cubes. Cookbook style. No text, no labels, no watermark."
+  },
+  "blog-paso-1": {
+   "aspect": "4:3",
+   "prompt": "Photorealistic cooking photograph, natural daylight, rustic Mediterranean kitchen: sliced ripe banana pieces spread on a small tray lined with baking paper, ready to freeze, a whole banana beside it. No text, no logos, no watermark."
+  },
+  "blog-paso-2": {
+   "aspect": "4:3",
+   "prompt": "Photorealistic cooking photograph, natural daylight, rustic Mediterranean kitchen: a glass blender jar filled with banana slices, milk, fresh cheese, rolled oats and a spoonful of peanut butter, before blending, a plain blender without any brand. No text, no logos, no watermark."
+  },
+  "blog-paso-3": {
+   "aspect": "4:3",
+   "prompt": "Photorealistic cooking photograph, natural daylight, rustic Mediterranean kitchen: a thick creamy beige banana smoothie being poured from a blender jar into a tall glass, a plain blender without any brand. No text, no logos, no watermark."
+  },
+  "blog-resultado": {
+   "aspect": "16:9",
+   "prompt": "Photorealistic food photograph, natural window light, rustic wooden table: a tall glass of thick creamy banana and peanut butter smoothie topped with banana slices, crushed peanuts and a pinch of cinnamon, a ripe banana and a small jar of peanut butter beside it. No text, no logos, no watermark."
+  }
+ },
+ "problemas-salud-ansiedad-por-comer": {
+  "blog-cover": {
+   "aspect": "16:9",
+   "prompt": "Photorealistic editorial lifestyle photograph, natural warm daylight, soft shallow depth of field, warm kitchen in the evening with plants and natural materials, muted earthy tones. A Spanish woman around 40 years old standing in front of the open fridge late in the evening, thoughtful and a bit tired, wearing a cosy cardigan, soft warm light. Natural look. No readable text, no logos, no watermark."
+  },
+  "blog-imagen-1": {
+   "aspect": "9:16",
+   "prompt": "Vertical editorial health infographic in Spanish, soft beige background, clean modern design. Title at the top: 'Causas físicas del hambre constante'. A thoughtful woman around 40 holding a cup of tea at the bottom. Six rounded white boxes with small simple icons stacked vertically, with this exact Spanish text: 'Glucosa que sube y baja', 'Tiroides acelerada', 'Dormir poco', 'Cambios hormonales', 'Algunos medicamentos', 'Comer muy poco'. Correct Spanish spelling with accents. No other text, no logos, no watermark."
+  },
+  "blog-imagen-2": {
+   "aspect": "9:16",
+   "prompt": "Vertical editorial health infographic in Spanish, soft beige background, clean modern design. Title at the top: 'Cuándo pedir un análisis'. A woman around 40 talking with a female doctor at the bottom. Five rounded white boxes with small simple icons stacked vertically, with this exact Spanish text: 'Hambre que no se calma', 'Peso que cambia sin motivo', 'Mucha sed y orinar a menudo', 'Palpitaciones o nervios', 'Cansancio persistente'. Correct Spanish spelling with accents. No other text, no logos, no watermark."
+  }
+ },
+ "efecto-rebote-por-que-recuperas-peso": {
+  "blog-cover": {
+   "aspect": "16:9",
+   "prompt": "Photorealistic editorial lifestyle photograph, natural warm daylight, soft shallow depth of field, bright Mediterranean kitchen with plants and natural materials, muted earthy tones. A Spanish woman around 45 years old in a light blue shirt serving herself a balanced plate of grilled fish, vegetables and wholegrain rice, relaxed and confident smile. Natural look. No readable text, no logos, no watermark."
+  },
+  "blog-imagen-1": {
+   "aspect": "9:16",
+   "prompt": "Vertical editorial nutrition infographic in Spanish, soft beige background, clean modern design. Title at the top: 'Por qué recuperas el peso'. A woman around 45 looking at a plate with a puzzled expression at the bottom. Five rounded white boxes with small simple icons stacked vertically, with this exact Spanish text: 'El hambre sube', 'El cuerpo gasta menos', 'Pierdes músculo', 'Vuelves a los hábitos de antes', 'La dieta no era para siempre'. Correct Spanish spelling with accents. No other text, no logos, no watermark."
+  },
+  "blog-imagen-2": {
+   "aspect": "9:16",
+   "prompt": "Vertical editorial nutrition infographic in Spanish, soft beige background, clean modern design. Title at the top: 'Señales de una dieta con rebote'. A woman around 45 holding a diet magazine with doubt at the bottom. Five rounded white boxes with small simple icons stacked vertically, with this exact Spanish text: 'Prohíbe grupos de alimentos', 'Promete kilos rápidos', 'Te deja con hambre', 'No encaja en tu vida social', 'Tiene fecha de fin'. Correct Spanish spelling with accents. No other text, no logos, no watermark."
+  }
+ },
+ "yodo-selenio-zinc-tiroides": {
+  "blog-cover": {
+   "aspect": "16:9",
+   "prompt": "Photorealistic editorial lifestyle photograph, natural warm daylight, soft shallow depth of field, bright Mediterranean kitchen with plants and natural materials, muted earthy tones. A Spanish woman around 45 years old preparing a plate with grilled fish, a boiled egg and green vegetables, a small bowl of Brazil nuts and pumpkin seeds on the counter, gentle smile. Natural look. No readable text, no logos, no watermark."
+  },
+  "blog-imagen-1": {
+   "aspect": "9:16",
+   "prompt": "Vertical editorial health infographic in Spanish, soft beige background, clean modern design. Title at the top: 'Qué hace cada nutriente'. A woman around 45 with a simple butterfly-shaped thyroid drawing on her neck at the bottom. Four rounded white boxes with small simple icons stacked vertically, with this exact Spanish text: 'Yodo: fabrica las hormonas', 'Selenio: las activa y protege', 'Zinc: ayuda a que funcionen', 'Hierro: también cuenta'. Correct Spanish spelling with accents. No other text, no logos, no watermark."
+  },
+  "blog-imagen-2": {
+   "aspect": "9:16",
+   "prompt": "Vertical editorial nutrition infographic in Spanish, soft beige background, clean modern design. Title at the top: 'Dónde encontrarlos'. A plate with fish, eggs and nuts at the bottom. Three rounded white boxes with small simple icons stacked vertically, with this exact Spanish text: 'Yodo: pescado, marisco, lácteos y sal yodada', 'Selenio: pescado, huevos y nueces de Brasil', 'Zinc: marisco, carne, legumbres y semillas'. Correct Spanish spelling with accents. No other text, no logos, no watermark."
+  }
+ },
+ "receta-huevos-rellenos-aguacate": {
+  "blog-ingredientes": {
+   "aspect": "4:3",
+   "prompt": "Delicate watercolour and fine ink illustration painted directly on a pure white background that fills the whole image edge to edge, no paper sheet, no frame, no border, no shadow, soft natural colours, ingredients arranged neatly and spaced apart across the whole image: six white eggs, a ripe avocado cut in half with its stone, a small open tin of tuna, a lime cut in half, a small red onion, a small bowl of sweet paprika and a bunch of fresh chives. Cookbook style. No text, no labels, no watermark."
+  },
+  "blog-paso-1": {
+   "aspect": "4:3",
+   "prompt": "Photorealistic cooking photograph, natural daylight, rustic Mediterranean kitchen: six eggs cooking in a small pot of boiling water on the stove, a bowl of cold water with ice beside it. No text, no logos, no watermark."
+  },
+  "blog-paso-2": {
+   "aspect": "4:3",
+   "prompt": "Photorealistic cooking photograph, natural daylight, rustic Mediterranean kitchen: peeled hard-boiled eggs cut in half lengthwise on a wooden board, the yolks removed into a small glass bowl beside them. No text, no logos, no watermark."
+  },
+  "blog-paso-3": {
+   "aspect": "4:3",
+   "prompt": "Photorealistic cooking photograph, natural daylight, rustic Mediterranean kitchen: a fork mashing ripe avocado with egg yolks and flaked tuna in a ceramic bowl, half a squeezed lime beside it. No text, no logos, no watermark."
+  },
+  "blog-resultado": {
+   "aspect": "16:9",
+   "prompt": "Photorealistic food photograph, natural window light, rustic wooden table: a white plate of deviled eggs filled with smooth green avocado and tuna cream, sprinkled with paprika and chopped chives, a lime wedge beside them. No text, no logos, no watermark."
+  }
+ }
+}

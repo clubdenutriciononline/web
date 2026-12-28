@@ -74,6 +74,10 @@ const ICONOS_POR_TEMA: [RegExp, Icono | Icono[]][] = [
   [/respira/, iconos.meditacion],
   [/colores/, iconos.zanahoria],
   [/permiso|bajar el ritmo/, iconos.corazon],
+  // Tanda 6 (28 dic): fermentados, suelo pélvico, huevos y lácteos.
+  [/ferment|k[eé]fir/, iconos.bacterias],
+  [/suelo p[eé]lvico/, iconos.cuerpo],
+  [/huevo|l[aá]cteo/, iconos.queso],
   [/c[oó]mo te hablas/, iconos.cerebroIdeas],
   [/[uú]ltima hora|antes de dormir/, iconos.luna],
   [/az[uú]car|dulce|harina/, iconos.piruleta],
